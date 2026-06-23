@@ -1,0 +1,33 @@
+{
+  "name": "openai-cost-tracker",
+  "version": "1.0.0",
+  "description": "Log every OpenAI API call with its real per-call cost to Postgres, then catch the misconfiguration that's quietly burning your budget. The logging wrapper, schema and monitoring SQL from the MirrorOps $847-bill video.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": ["dist", "sql", "src"],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "keywords": ["openai", "cost", "llmops", "monitoring", "postgres", "gpt-4o", "ai-cost-tracking"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mirrorops-io/openai-cost-tracker.git"
+  },
+  "peerDependencies": {
+    "openai": ">=4",
+    "pg": ">=8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.0",
+    "openai": "^4.67.0",
+    "pg": "^8.13.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
